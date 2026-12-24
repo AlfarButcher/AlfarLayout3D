@@ -1,0 +1,601 @@
+[
+  {
+    "id": "",
+    "kind": "wall",
+    "x": 0.0,
+    "y": 110.0,
+    "w": 450.6,
+    "h": 0.0,
+    "label": ""
+  },
+  {
+    "id": "",
+    "kind": "wall",
+    "x": 0.0,
+    "y": 110.0,
+    "w": 0,
+    "h": 1240.0,
+    "label": "",
+    "vertical": true
+  },
+  {
+    "id": "",
+    "kind": "wall",
+    "x": 0.0,
+    "y": 1350.0,
+    "w": 471.6,
+    "h": 0.0,
+    "label": ""
+  },
+  {
+    "id": "",
+    "kind": "wall",
+    "x": 450.6,
+    "y": 110.0,
+    "w": 0,
+    "h": 115.0,
+    "label": "",
+    "vertical": true
+  },
+  {
+    "id": "cuci-keranjang",
+    "kind": "room",
+    "x": 0.0,
+    "y": 30.0,
+    "w": 234.0,
+    "h": 80.0,
+    "label": "Cuci Keranjang"
+  },
+  {
+    "id": "penyimpanan-keranjang-kering",
+    "kind": "room",
+    "x": 310.9,
+    "y": 30.0,
+    "w": 139.7,
+    "h": 80.0,
+    "label": "Penyimpanan Keranjang Kering"
+  },
+  {
+    "id": "lorong-cuci-keranjang-masuk",
+    "kind": "door",
+    "x": 170.0,
+    "y": 8.0,
+    "w": 10.0,
+    "h": 44.0,
+    "label": "",
+    "basket": true
+  },
+  {
+    "id": "lorong-cuci-keranjang-keluar",
+    "kind": "door",
+    "x": 217.5,
+    "y": 65.0,
+    "w": 33.0,
+    "h": 10.0,
+    "label": "",
+    "vertical": true,
+    "basket": true
+  },
+  {
+    "id": "lorong-penyimpanan-keranjang",
+    "kind": "door",
+    "x": 298.7,
+    "y": 65.0,
+    "w": 24.4,
+    "h": 10.0,
+    "label": "",
+    "vertical": true,
+    "basket": true
+  },
+  {
+    "id": "abf-2",
+    "kind": "room",
+    "x": 0.0,
+    "y": 110.0,
+    "w": 234.0,
+    "h": 115.0,
+    "label": "ABF 2"
+  },
+  {
+    "id": "pintu-abf-2",
+    "kind": "door",
+    "x": 91.0,
+    "y": 203.0,
+    "w": 30.0,
+    "h": 44.0,
+    "label": ""
+  },
+  {
+    "id": "",
+    "kind": "wall",
+    "x": 234.0,
+    "y": 225.0,
+    "w": 76.9,
+    "h": 0.0,
+    "label": ""
+  },
+  {
+    "id": "abf-3",
+    "kind": "room",
+    "x": 310.9,
+    "y": 110.0,
+    "w": 139.7,
+    "h": 115.0,
+    "label": "ABF 3"
+  },
+  {
+    "id": "pintu-abf-3",
+    "kind": "door",
+    "x": 365.7,
+    "y": 203.0,
+    "w": 30.0,
+    "h": 44.0,
+    "label": ""
+  },
+  {
+    "id": "rak-loyang",
+    "kind": "equipment",
+    "x": 234.0,
+    "y": 225.0,
+    "w": 76.9,
+    "h": 45.6,
+    "label": "Rak Loyang"
+  },
+  {
+    "id": "cuci-loyang",
+    "kind": "equipment",
+    "x": 416.9,
+    "y": 294.0,
+    "w": 33.7,
+    "h": 90.0,
+    "label": "Cuci Loyang"
+  },
+  {
+    "id": "out-keranjang",
+    "kind": "room",
+    "x": 450.6,
+    "y": 225.0,
+    "w": 28.8,
+    "h": 105.0,
+    "label": "Out Keranjang"
+  },
+  {
+    "id": "lorong-out-keranjang-kiri",
+    "kind": "door",
+    "x": 440.8,
+    "y": 272.5,
+    "w": 19.5,
+    "h": 10.0,
+    "label": "",
+    "vertical": true,
+    "basket": true
+  },
+  {
+    "id": "lorong-out-keranjang-kanan",
+    "kind": "door",
+    "x": 469.6,
+    "y": 272.5,
+    "w": 19.6,
+    "h": 10.0,
+    "label": "",
+    "vertical": true,
+    "basket": true
+  },
+  {
+    "id": "out-cs",
+    "kind": "room",
+    "x": 450.6,
+    "y": 330.0,
+    "w": 28.8,
+    "h": 140.0,
+    "label": "Out CS"
+  },
+  {
+    "id": "lorong-out-cs-kiri",
+    "kind": "door",
+    "x": 440.8,
+    "y": 395.0,
+    "w": 19.5,
+    "h": 10.0,
+    "label": "",
+    "vertical": true,
+    "basket": true
+  },
+  {
+    "id": "lorong-out-cs",
+    "kind": "door",
+    "x": 469.6,
+    "y": 395.0,
+    "w": 19.6,
+    "h": 10.0,
+    "label": "",
+    "vertical": true,
+    "basket": true
+  },
+  {
+    "id": "ruang-packing",
+    "kind": "room",
+    "x": 0.0,
+    "y": 355.0,
+    "w": 204.0,
+    "h": 581.0,
+    "label": "Ruang Packing"
+  },
+  {
+    "id": "area-packing",
+    "kind": "equipment",
+    "x": 0.0,
+    "y": 355.0,
+    "w": 33.0,
+    "h": 581.0,
+    "label": "Area Packing"
+  },
+  {
+    "id": "admin-packing",
+    "kind": "equipment",
+    "x": 0.0,
+    "y": 225.0,
+    "w": 33.0,
+    "h": 130.0,
+    "label": "Meja Admin 1"
+  },
+  {
+    "id": "penimbangan-admin-1",
+    "kind": "equipment",
+    "x": 33.0,
+    "y": 325.0,
+    "w": 45.0,
+    "h": 30.0,
+    "label": "Penimbangan"
+  },
+  {
+    "id": "qc-packing",
+    "kind": "equipment",
+    "x": 135.0,
+    "y": 355.0,
+    "w": 69.0,
+    "h": 35.0,
+    "label": "QC inline"
+  },
+  {
+    "id": "qc-packing-kiri",
+    "kind": "equipment",
+    "x": 33.0,
+    "y": 355.0,
+    "w": 45.0,
+    "h": 35.0,
+    "label": "QC inline"
+  },
+  {
+    "id": "seal",
+    "kind": "equipment",
+    "x": 181.2,
+    "y": 475.0,
+    "w": 22.8,
+    "h": 296.4,
+    "label": "Seal"
+  },
+  {
+    "id": "barcode",
+    "kind": "equipment",
+    "x": 181.2,
+    "y": 771.4,
+    "w": 22.8,
+    "h": 164.6,
+    "label": "Barcode"
+  },
+  {
+    "id": "pintu-packing-atas",
+    "kind": "door",
+    "x": 91.0,
+    "y": 333.0,
+    "w": 30.0,
+    "h": 44.0,
+    "label": ""
+  },
+  {
+    "id": "pintu-packing-kanan",
+    "kind": "door",
+    "x": 189.9,
+    "y": 413.5,
+    "w": 28.2,
+    "h": 30.0,
+    "label": "",
+    "vertical": true
+  },
+  {
+    "id": "pintu-packing-bawah",
+    "kind": "door",
+    "x": 92.4,
+    "y": 908.0,
+    "w": 30.0,
+    "h": 56.0,
+    "label": ""
+  },
+  {
+    "id": "ruang-admin",
+    "kind": "equipment",
+    "x": 0.0,
+    "y": 936.0,
+    "w": 33.0,
+    "h": 72.0,
+    "label": "Meja Admin 2"
+  },
+  {
+    "id": "penimbangan-admin-2",
+    "kind": "equipment",
+    "x": 33.0,
+    "y": 978.0,
+    "w": 45.0,
+    "h": 30.0,
+    "label": "Penimbangan"
+  },
+  {
+    "id": "abf-1",
+    "kind": "room",
+    "x": 0.0,
+    "y": 1008.0,
+    "w": 196.2,
+    "h": 282.0,
+    "label": "ABF 1 (Blasting)"
+  },
+  {
+    "id": "ruang-sterilisasi",
+    "kind": "room",
+    "x": 0.0,
+    "y": 1290.0,
+    "w": 275.4,
+    "h": 60.0,
+    "label": "Ruang Sterilisasi"
+  },
+  {
+    "id": "pintu-abf-1",
+    "kind": "door",
+    "x": 92.4,
+    "y": 978.5,
+    "w": 30.0,
+    "h": 59.0,
+    "label": ""
+  },
+  {
+    "id": "pintu-lorong-transisi",
+    "kind": "door",
+    "x": 220.8,
+    "y": 1268.0,
+    "w": 30.0,
+    "h": 44.0,
+    "label": ""
+  },
+  {
+    "id": "pintu-sterilisasi-bawah",
+    "kind": "door",
+    "x": 59.0,
+    "y": 1328.0,
+    "w": 30.0,
+    "h": 44.0,
+    "label": ""
+  },
+  {
+    "id": "ruang-ganti-apd",
+    "kind": "room",
+    "x": 0.0,
+    "y": 1350.0,
+    "w": 196.2,
+    "h": 60.0,
+    "label": "Ruang Ganti APD"
+  },
+  {
+    "id": "pintu-ganti-apd-kanan",
+    "kind": "door",
+    "x": 178.5,
+    "y": 1365.0,
+    "w": 35.4,
+    "h": 30.0,
+    "label": "",
+    "vertical": true
+  },
+  {
+    "id": "ruang-daging-giling",
+    "kind": "room",
+    "x": 275.4,
+    "y": 470.0,
+    "w": 204.0,
+    "h": 100.0,
+    "label": "Ruangan Daging Giling"
+  },
+  {
+    "id": "mesin-cacah",
+    "kind": "equipment",
+    "x": 344.1,
+    "y": 470.0,
+    "w": 66.6,
+    "h": 25.0,
+    "label": "Mesin Cacah"
+  },
+  {
+    "id": "mesin-giling",
+    "kind": "equipment",
+    "x": 344.1,
+    "y": 545.0,
+    "w": 66.6,
+    "h": 25.0,
+    "label": "Mesin Giling"
+  },
+  {
+    "id": "pintu-daging-giling",
+    "kind": "door",
+    "x": 262.3,
+    "y": 505.0,
+    "w": 26.2,
+    "h": 30.0,
+    "label": "",
+    "vertical": true
+  },
+  {
+    "id": "ruang-gramasi",
+    "kind": "room",
+    "x": 275.4,
+    "y": 570.0,
+    "w": 204.0,
+    "h": 366.0,
+    "label": "Ruangan Gramasi"
+  },
+  {
+    "id": "meja-gramasi-kiri",
+    "kind": "equipment",
+    "x": 275.4,
+    "y": 705.0,
+    "w": 23.5,
+    "h": 96.0,
+    "label": "Meja Gramasi"
+  },
+  {
+    "id": "meja-gramasi-atas",
+    "kind": "equipment",
+    "x": 275.4,
+    "y": 570.0,
+    "w": 175.2,
+    "h": 28.8,
+    "label": "Meja Gramasi"
+  },
+  {
+    "id": "meja-gramasi-kanan",
+    "kind": "equipment",
+    "x": 450.6,
+    "y": 570.0,
+    "w": 28.8,
+    "h": 366.0,
+    "label": "Meja Gramasi"
+  },
+  {
+    "id": "pintu-gramasi",
+    "kind": "door",
+    "x": 262.3,
+    "y": 655.0,
+    "w": 26.2,
+    "h": 30.0,
+    "label": "",
+    "vertical": true
+  },
+  {
+    "id": "pintu-gramasi-bawah",
+    "kind": "door",
+    "x": 262.3,
+    "y": 821.0,
+    "w": 26.2,
+    "h": 30.0,
+    "label": "",
+    "vertical": true
+  },
+  {
+    "id": "qc-gramasi-kiri",
+    "kind": "equipment",
+    "x": 304.5,
+    "y": 896.0,
+    "w": 57.7,
+    "h": 40.0,
+    "label": "QC inline"
+  },
+  {
+    "id": "qc-gramasi-kanan",
+    "kind": "equipment",
+    "x": 382.2,
+    "y": 896.0,
+    "w": 57.6,
+    "h": 40.0,
+    "label": "QC inline"
+  },
+  {
+    "id": "ruang-bahan-baku",
+    "kind": "room",
+    "x": 275.4,
+    "y": 936.0,
+    "w": 196.2,
+    "h": 354.0,
+    "label": "Ruangan Bahan Baku"
+  },
+  {
+    "id": "bahan-baku-bersih",
+    "kind": "equipment",
+    "x": 275.4,
+    "y": 936.0,
+    "w": 22.6,
+    "h": 177.0,
+    "label": "Bahan Baku Bersih"
+  },
+  {
+    "id": "bak-cuci",
+    "kind": "equipment",
+    "x": 443.9,
+    "y": 936.0,
+    "w": 27.7,
+    "h": 354.0,
+    "label": "Bak Cuci"
+  },
+  {
+    "id": "lorong",
+    "kind": "door",
+    "x": 367.2,
+    "y": 914.0,
+    "w": 10.0,
+    "h": 44.0,
+    "label": "",
+    "basket": true
+  },
+  {
+    "id": "ruang-tally",
+    "kind": "room",
+    "x": 275.4,
+    "y": 1290.0,
+    "w": 196.2,
+    "h": 60.0,
+    "label": "Ruang Tally Bahan Baku"
+  },
+  {
+    "id": "lorong-tally",
+    "kind": "door",
+    "x": 367.2,
+    "y": 1268.0,
+    "w": 10.0,
+    "h": 44.0,
+    "label": "",
+    "basket": true
+  },
+  {
+    "id": "pintu-bahan-baku",
+    "kind": "door",
+    "x": 262.8,
+    "y": 1133.0,
+    "w": 25.2,
+    "h": 30.0,
+    "label": "",
+    "vertical": true
+  },
+  {
+    "id": "penimbangan-tally",
+    "kind": "equipment",
+    "x": 386.3,
+    "y": 1299.0,
+    "w": 83.2,
+    "h": 40.0,
+    "label": "Penimbangan"
+  },
+  {
+    "id": "qc-bahan-baku",
+    "kind": "equipment",
+    "x": 330.6,
+    "y": 1380.0,
+    "w": 83.2,
+    "h": 30.0,
+    "label": "QC inline"
+  },
+  {
+    "id": "pintu-tally-bawah",
+    "kind": "door",
+    "x": 357.2,
+    "y": 1328.0,
+    "w": 30.0,
+    "h": 44.0,
+    "label": ""
+  }
+]
